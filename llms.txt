@@ -16,9 +16,9 @@ MoonGrow ayuda a jardineros y aficionados a las plantas a planificar siembra, ri
 - Luna nueva: reposo; preparar tierra, desbrozar y abonar el suelo.
 
 ## Páginas
-- Inicio / Calendario lunar: https://moongrow.app/
-- Plantas: https://moongrow.app/?view=plantas
-- Riegos: https://moongrow.app/?view=riegos
+- Inicio / Calendario lunar: https://moongrow.edevcr.com/
+- Plantas: https://moongrow.edevcr.com/?view=plantas
+- Riegos: https://moongrow.edevcr.com/?view=riegos
 
 ## Tecnología
 PWA estática (HTML, CSS, JavaScript), sin servidor ni base de datos. Cálculo lunar basado en el mes sinódico (29,53 días).

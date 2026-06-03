@@ -1,0 +1,23 @@
+# MoonGrow — configuración de Netlify (sitio estático, sin build)
+[build]
+  publish = "."
+  command = ""
+
+# El service worker debe poder controlar toda la raíz y no quedar cacheado de forma agresiva
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    Service-Worker-Allowed = "/"
+
+# El manifest con su tipo MIME correcto
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+# Cache largo para los iconos (no cambian a menudo)
+[[headers]]
+  for = "/icons/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

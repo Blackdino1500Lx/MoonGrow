@@ -19,4 +19,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://moongrow.app/sitemap.xml
+Sitemap: https://moongrow.edevcr.com/sitemap.xml
