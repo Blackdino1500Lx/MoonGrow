@@ -1,0 +1,14 @@
+# Temporales
+*.tmp
+*.bak
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencias / build (por si acaso a futuro)
+node_modules/
+dist/
+.cache/

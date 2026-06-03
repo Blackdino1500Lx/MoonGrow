@@ -168,8 +168,6 @@
       abono: 'Nitrógeno y potasio; materia orgánica al plantar.',
       faseSiembra: 'creciente', faseCosecha: 'llena',
       consejo: 'Planta los esquejes (semilla) en creciente.' },
-
-    // --- Tubérculos y raíces tropicales ---
     { id: 'yuca', nombre: 'Yuca', alias: ['mandioca', 'casava', 'cassava'], tipo: 'Tubérculo', emoji: '🥔',
       luz: 'Pleno sol', riegoVerano: 6, riegoInvierno: 14,
       agua: 'Muy resistente a la sequía; riego escaso una vez establecida.',
@@ -200,8 +198,6 @@
       abono: 'Materia orgánica rica; potasio para el rizoma.',
       faseSiembra: 'cuarto-men', faseCosecha: 'menguante',
       consejo: 'Siembra el rizoma en menguante, en semisombra.' },
-
-    // --- Frutales tropicales ---
     { id: 'platano', nombre: 'Plátano / Banano', alias: ['banano', 'guineo', 'banana'], tipo: 'Frutal tropical', emoji: '🍌',
       luz: 'Pleno sol', riegoVerano: 3, riegoInvierno: 7,
       agua: 'Mucha agua y humedad; nunca dejar secar del todo.',
@@ -316,8 +312,6 @@
       abono: 'Potasio en fructificación; materia orgánica abundante.',
       faseSiembra: 'creciente', faseCosecha: 'llena',
       consejo: 'Clima cálido y húmedo. Cosecha racimos maduros en llena.' },
-
-    // --- Hortalizas y condimentos ---
     { id: 'chile', nombre: 'Chile / Ají', alias: ['aji', 'chiltoma', 'chile picante', 'chiles', 'chile dulce'], tipo: 'Hortaliza de fruto', emoji: '🌶️',
       luz: 'Pleno sol', riegoVerano: 2, riegoInvierno: 5,
       agua: 'Riego regular y constante; sin encharcar. El calor le favorece.',
@@ -372,8 +366,6 @@
       abono: 'Poco exigente; materia orgánica al inicio de las lluvias.',
       faseSiembra: 'creciente', faseCosecha: 'llena',
       consejo: 'Sus semillas dan color rojo a la comida. Muy rústico.' },
-
-    // --- Aromáticas y medicinales tropicales ---
     { id: 'zacate-limon', nombre: 'Zacate de limón', alias: ['zacate de limon', 'hierba limon', 'lemongrass', 'te limon', 'citronela'], tipo: 'Aromática', emoji: '🌾',
       luz: 'Pleno sol', riegoVerano: 3, riegoInvierno: 8,
       agua: 'Tolera sequía; riego moderado. Muy rústico.',
@@ -404,8 +396,6 @@
       abono: 'Potasio y fósforo para floración; materia orgánica.',
       faseSiembra: 'creciente', faseCosecha: 'llena',
       consejo: 'Sus cálices se usan para agua/té. Siembra en creciente.' },
-
-    // --- Ornamentales tropicales ---
     { id: 'veranera', nombre: 'Veranera / Buganvilia', alias: ['buganvilia', 'bugambilia', 'veranera', 'napoleon', 'trinitaria'], tipo: 'Trepadora / Flor', emoji: '🌸',
       luz: 'Pleno sol', riegoVerano: 4, riegoInvierno: 10,
       agua: 'Tolera sequía; florece más si la riegas poco. Odia el encharcamiento.',
