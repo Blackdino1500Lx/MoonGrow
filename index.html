@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1026" />
+
+  <!-- ============ SEO ============ -->
+  <title>MoonGrow — Calendario Lunar y Recordatorios de Riego para tus Plantas</title>
+  <meta name="description" content="MoonGrow es una app gratuita con el calendario de fases lunares mes a mes y recordatorios de riego por tipo de planta. Consejos de abono, luz y jardinería lunar para que tus plantas crezcan mejor." />
+  <meta name="keywords" content="fases lunares, calendario lunar, riego de plantas, recordatorio de riego, jardinería lunar, abono plantas, cuándo regar, luna llena, luna nueva, huerto, plantas de interior" />
+  <meta name="author" content="MoonGrow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://moongrow.app/" />
+  <meta name="language" content="Spanish" />
+
+  <!-- ============ Open Graph / redes ============ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MoonGrow" />
+  <meta property="og:title" content="MoonGrow — Calendario Lunar y Riego de Plantas" />
+  <meta property="og:description" content="Fases lunares mes a mes + recordatorios de riego por tipo de planta, con consejos de abono y jardinería lunar." />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:url" content="https://moongrow.app/" />
+  <meta property="og:image" content="https://moongrow.app/icons/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MoonGrow — Calendario Lunar y Riego de Plantas" />
+  <meta name="twitter:description" content="Fases lunares mes a mes + recordatorios de riego inteligentes para tus plantas." />
+  <meta name="twitter:image" content="https://moongrow.app/icons/og-image.png" />
+
+  <!-- ============ PWA ============ -->
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="MoonGrow" />
+  <meta name="mobile-web-app-capable" content="yes" />
+
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/css/styles.css" as="style" />
+  <link rel="stylesheet" href="/css/styles.css" />
+
+  <!-- ============ Datos estructurados (JSON-LD) para Google e IA ============ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "MoonGrow",
+    "alternateName": "MoonGrow Calendario Lunar y Riego",
+    "url": "https://moongrow.app/",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Web, Android, iOS",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": "es",
+    "description": "Aplicación web progresiva (PWA) gratuita que muestra las fases lunares mes a mes y permite crear recordatorios de riego por tipo de planta, con consejos de abono, luz y jardinería lunar.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "featureList": [
+      "Calendario de fases lunares mes a mes",
+      "Recordatorios de riego por tipo de planta",
+      "Eventos de calendario (.ics) y notificaciones",
+      "Consejos de abono y fertilizantes recomendados",
+      "Consejos de jardinería lunar",
+      "Funciona sin conexión (PWA)"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Qué es la jardinería lunar?",
+        "acceptedAnswer": { "@type": "Answer", "text": "La jardinería lunar es la práctica tradicional de planificar la siembra, el riego, la poda y la cosecha según las fases de la Luna. En luna creciente se favorece el crecimiento de hojas y frutos; en luna menguante, el de raíces y las labores de poda." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuándo es mejor regar las plantas según la luna?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Las plantas absorben mejor el agua durante la luna creciente y la luna llena, cuando la savia sube hacia la parte aérea. MoonGrow ajusta la frecuencia de riego al tipo de planta y a la estación." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿MoonGrow necesita conexión a internet?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. MoonGrow es una PWA que funciona sin conexión una vez cargada. Los cálculos lunares y los recordatorios se hacen en tu dispositivo, sin base de datos externa." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo me avisa MoonGrow de cuándo regar?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Puedes exportar un evento de calendario (.ics) que se repite según la frecuencia de riego de cada planta, o activar las notificaciones del navegador para recibir avisos en tu teléfono." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="app-header">
+    <span class="logo" aria-hidden="true">🌙</span>
+    <div>
+      <h1>MoonGrow</h1>
+      <p>Fases lunares y riego inteligente de tus plantas</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ======================= VISTA LUNA (por defecto, lo primero) ======================= -->
+    <div class="view active" id="view-luna">
+      <section class="card moon-hero" aria-labelledby="moon-name">
+        <div class="moon-visual" role="img" aria-label="Fase lunar de hoy">
+          <div class="moon-disc"></div>
+          <div class="moon-shadow" id="moon-shadow"></div>
+        </div>
+        <div class="info">
+          <h2 id="moon-name">Luna</h2>
+          <div class="sub" id="moon-sub">Cargando…</div>
+          <div class="pct" id="moon-pct"></div>
+        </div>
+      </section>
+
+      <div class="install-banner" id="install-banner">
+        <span aria-hidden="true">📲</span>
+        <span class="txt">Instala MoonGrow en tu teléfono para tenerla siempre a mano.</span>
+        <button class="btn" id="install-btn">Instalar</button>
+      </div>
+
+      <section class="card" aria-label="Calendario lunar">
+        <div class="cal-head">
+          <button class="icon-btn" id="prev-month" aria-label="Mes anterior">‹</button>
+          <span class="month" id="cal-month">—</span>
+          <div class="cal-nav">
+            <button class="icon-btn" id="today-btn" aria-label="Hoy">●</button>
+            <button class="icon-btn" id="next-month" aria-label="Mes siguiente">›</button>
+          </div>
+        </div>
+        <div class="weekdays" id="weekdays"></div>
+        <div class="grid" id="cal-grid"></div>
+        <div class="day-detail" id="day-detail"></div>
+        <div class="legend">
+          <span>🌑 Nueva</span><span>🌓 C. creciente</span><span>🌕 Llena</span><span>🌗 C. menguante</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Consejo lunar de hoy</h2>
+        <div class="advice" id="today-advice"></div>
+      </section>
+    </div>
+
+    <!-- ======================= VISTA PLANTAS ======================= -->
+    <div class="view" id="view-plantas">
+      <section class="card">
+        <h2>Busca tu planta</h2>
+        <p style="color:var(--muted);font-size:.85rem;margin-top:0">Escribe el nombre y MoonGrow te dirá cómo regarla, qué abono usar y cuándo según la luna.</p>
+        <div class="search-box">
+          <input id="plant-input" type="search" inputmode="search" placeholder="Ej.: tomate, albahaca, suculenta…" aria-label="Nombre de la planta" />
+          <button class="btn" id="search-btn">Buscar</button>
+        </div>
+        <div class="chips" id="plant-chips" aria-label="Plantas populares"></div>
+      </section>
+      <section class="card" id="plant-result-wrap">
+        <div id="plant-result"><p class="empty-state">Busca una planta para ver sus cuidados.</p></div>
+      </section>
+    </div>
+
+    <!-- ======================= VISTA RIEGOS ======================= -->
+    <div class="view" id="view-riegos">
+      <section class="card">
+        <h2>Mis recordatorios de riego</h2>
+        <p style="color:var(--muted);font-size:.85rem;margin-top:0">Recibe avisos de riego con notificaciones o expórtalos a tu calendario.</p>
+        <div class="btn-row">
+          <button class="btn secondary" id="notif-btn">🔔 Activar notificaciones</button>
+        </div>
+        <div id="reminder-list"></div>
+      </section>
+    </div>
+
+    <!-- ======================= Contenido SEO (visible y rastreable) ======================= -->
+    <section class="card seo-content" aria-label="Información sobre jardinería lunar">
+      <h2>Calendario lunar y riego de plantas</h2>
+      <p>MoonGrow reúne en una sola app el <strong>calendario de fases lunares</strong> mes a mes y un sistema de <strong>recordatorios de riego por tipo de planta</strong>. Planifica la siembra, el riego, la poda y la cosecha siguiendo la sabiduría de la <strong>jardinería lunar</strong>, y recibe avisos para no olvidarte de regar.</p>
+      <details>
+        <summary>¿Cómo influye la luna en las plantas?</summary>
+        <p>En <strong>luna creciente</strong> la savia sube hacia las hojas y frutos: es buen momento para sembrar hortalizas de hoja y de fruto, abonar y trasplantar. En <strong>luna menguante</strong> la energía baja hacia las raíces: ideal para sembrar tubérculos y raíces, podar y hacer esquejes.</p>
+      </details>
+      <details>
+        <summary>¿Cada cuánto regar cada planta?</summary>
+        <p>La frecuencia depende del tipo de planta y la estación. Las suculentas y aromáticas mediterráneas necesitan poca agua; las hortalizas de hoja y fruto, riego frecuente. Busca tu planta en MoonGrow para ver su frecuencia recomendada en verano e invierno.</p>
+      </details>
+      <details>
+        <summary>¿Qué abono usar?</summary>
+        <p>Las plantas de hoja agradecen abonos ricos en <strong>nitrógeno</strong>; las de flor y fruto, ricos en <strong>potasio y fósforo</strong>. MoonGrow indica el abono recomendado para cada planta del catálogo.</p>
+      </details>
+    </section>
+
+    <footer>
+      <p>🌙 MoonGrow · App gratuita de fases lunares y riego de plantas · Funciona sin conexión</p>
+    </footer>
+  </main>
+
+  <!-- ======================= Navegación inferior (la luna primero) ======================= -->
+  <nav class="tabbar" aria-label="Navegación principal">
+    <button data-view="luna" class="active"><span class="ic" aria-hidden="true">🌙</span>Luna</button>
+    <button data-view="plantas"><span class="ic" aria-hidden="true">🪴</span>Plantas</button>
+    <button data-view="riegos"><span class="ic" aria-hidden="true">💧</span>Riegos</button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/moon.js" defer></script>
+  <script src="/js/plants.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# MoonGrow
+
+> PWA gratuita en español que muestra las fases lunares mes a mes y permite crear recordatorios de riego por tipo de planta, con consejos de abono, luz y jardinería lunar. Funciona sin conexión y sin base de datos: todos los cálculos y datos se procesan en el dispositivo del usuario.
+
+MoonGrow ayuda a jardineros y aficionados a las plantas a planificar siembra, riego, poda y cosecha siguiendo el calendario lunar.
+
+## Funciones principales
+- Calendario de fases lunares mes a mes con detalle por día y consejo de jardinería lunar.
+- Buscador de plantas: el usuario escribe el nombre y obtiene frecuencia de riego (verano/invierno), tipo de luz, abono recomendado y consejo según la fase lunar.
+- Recordatorios de riego exportables como evento de calendario (.ics) o mediante notificaciones del navegador.
+
+## Conceptos clave de jardinería lunar
+- Luna creciente: la savia sube; favorece hojas, flores y frutos. Bueno para sembrar hortalizas de hoja/fruto, abonar y trasplantar.
+- Luna llena: máxima vitalidad aérea; ideal para cosechar frutos y hierbas (más aroma) y abonar.
+- Luna menguante: la energía baja a la raíz; bueno para sembrar raíces y tubérculos, podar y hacer esquejes.
+- Luna nueva: reposo; preparar tierra, desbrozar y abonar el suelo.
+
+## Páginas
+- Inicio / Calendario lunar: https://moongrow.app/
+- Plantas: https://moongrow.app/?view=plantas
+- Riegos: https://moongrow.app/?view=riegos
+
+## Tecnología
+PWA estática (HTML, CSS, JavaScript), sin servidor ni base de datos. Cálculo lunar basado en el mes sinódico (29,53 días).
